@@ -1,13 +1,19 @@
 ## Contexto do Projeto
 
-No mercado financeiro, dados não são apenas registros em um banco de dados; eles representam o patrimônio, a privacidade e a confiança dos clientes. À medida que as instituições migram para arquiteturas de dados modernas e descentralizadas, como o dbt Mesh, o desafio deixa de ser apenas mover o dado e passa a ser o controle federado sobre ele.
+Este repositório foi desenvolvido como um estudo de caso e projeto conceitual com o objetivo de explorar os pilares de Governança e Cibersegurança aplicados à área de dados no setor financeiro.
+No mercado financeiro, a migração para arquiteturas descentralizadas exige controle federado, rastreabilidade e conformidade com diretrizes regulatórias, como as exigências do Banco Central do Brasil (BACEN) e da LGPD. Este trabalho busca mapear, em nível de arquitetura e documentação de processos, como a governança deve atuar para garantir dados limpos, auditáveis e seguros.
 
-Um pipeline de dados sem governança gera relatórios não confiáveis, enquanto um pipeline sem cibersegurança expõe informações sensíveis (PII) a vazamentos. No cenário brasileiro, o Banco Central do Brasil (BACEN) impõe regras rígidas de segurança cibernética e rastreabilidade através da Resolução CMN 4.893. Por isso, o papel do Analytics Engineer vai além da escrita de códigos SQL e Python eficientes: ele precisa garantir que o dado seja limpo, auditável, seguro e que sua origem e transformações sejam perfeitamente mapeadas por meio de linhagem de dados.
+**Nota:** Trata-se de uma proposta de framework analítico desenvolvida durante minha transição de carreira para a área de dados, focada no entendimento de processos, regras de negócio e políticas de governança, servindo como base estrutural para futuras implementações técnicas.
 
 ---
 
 ## Objetivos do Projeto
 
+No mercado financeiro, dados não são apenas registros em um banco de dados; eles representam o patrimônio, a privacidade e a confiança dos clientes. À medida que as instituições migram para arquiteturas de dados modernas e descentralizadas, como o dbt Mesh, o desafio deixa de ser apenas mover o dado e passa a ser o controle federado sobre ele.
+
+Um pipeline de dados sem governança gera relatórios não confiáveis, enquanto um pipeline sem cibersegurança expõe informações sensíveis (PII) a vazamentos. No cenário brasileiro, o Banco Central do Brasil (BACEN) impõe regras rígidas de segurança cibernética e rastreabilidade através da Resolução CMN 4.893. Por isso, o papel do Analytics Engineer vai além da escrita de códigos SQL e Python eficientes: ele precisa garantir que o dado seja limpo, auditável, seguro e que sua origem e transformações sejam perfeitamente mapeadas por meio de linhagem de dados.
+
+Com este projeto pretendemos:
 - **Compreender e operacionalizar a linhagem de dados** para rastrear o fluxo das informações desde a origem até o consumo final, permitindo a identificação de causas raiz e a auditoria granular de todas as transformações ocorridas no pipeline.
 - **Conectar as exigências regulatórias do Banco Central do Brasil** (Resolução CMN 4.893 e a nova CMN 5.274/2025) e as diretrizes da FEBRABAN 2026 à engenharia de analytics, convertendo obrigações de conformidade em requisitos técnicos de arquitetura segura.
 - **Dominar padrões de governança federada e moderna** por meio da implementação de dbt Mesh, utilizando contratos de dados (Data Contracts) para garantir estabilidade, escalabilidade e a autonomia necessária para domínios financeiros complexos.
